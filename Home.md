@@ -1,1 +1,1 @@
-Welcome to the chatguide wiki!
+### EVERYTHING IN THIS LIST IS FACT CHECKED 
