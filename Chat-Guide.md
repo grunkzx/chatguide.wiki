@@ -13,7 +13,7 @@
 * Anik - (Needs further research)
 * Raf - Dominican, likes video games and japan culture, smarty pants face ass
 * Wavy - Pro black, Most knowledgeable, roast chat members who deserve it A LOT
-* The Homie - Says non sense on 90% of his posts, almost chokes on corn 
+* The Homie - Says non sense on 90% of his posts, almost chokes on corn - [Here](https://i.imgur.com/Y6n0frx.png)
 * Shattered - Fattest poster, loves pawgs and jacks off a lot, hes an ass man, labeled as worst poster of 2020
 * Dot - Very inactive poster
 * Trill - Chill poster
