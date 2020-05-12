@@ -5,7 +5,7 @@
 * Katsura (Needs further research)
 * Hanako - Depressed gay weirdo, very sensitive, proud LGBT fag
 * Ghost - another gay weirdo, stay away from this poster he will try to fuck you if he gets a chance, his race is definitely not black
-* Flan - Spends most of his day jacking off to cp type shit	
+* Flan - Spends most of his day jacking off to cp type shit, he fucked a 16 year old	
 * Moodie - Indian nigga that lives in NY,  pro capitalism, pro Trump
 * Sas - Most weirdo poster contender, refers himself as a ''she'', wont talk on voice chat ever, could be a mute person
 * Karim - Bestiality avocate, wants to pregnate numerous exotic animals
