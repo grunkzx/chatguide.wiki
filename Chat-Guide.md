@@ -13,7 +13,7 @@
 * Anik - (Needs further research)
 * Raf - Dominican, likes video games and japan culture, smarty pants face ass
 * Wavy - Pro black, Most knowledgeable, roast chat members who deserve it A LOT
-* The Homie - Says non sense on 90% of his posts, almost chokes on corn https://i.imgur.com/Y6n0frx.png
+* The Homie - Says non sense on 90% of his posts, almost chokes on corn 
 * Shattered - Fattest poster, loves pawgs and jacks off a lot, hes an ass man, labeled as worst poster of 2020
 * Dot - Very inactive poster
 * Trill - Chill poster
@@ -23,17 +23,10 @@
 * OST - Spends most of his day jacking off to Otaku twitch streamers, hes from the Philippines 
 * John Michael - Weirdo cracker that thinks he can mix songs or is good at it
 
+***
+
 
 ### Retired Members
 * Dior - Manlet voice face ass nigga, very hostile, tried to spoil ff7r to Raf, permabanned
 * Mojo - Philly nigga, always depressed, someone muted him and he started crying, left
 * Dew - used to spam chat with ''SOMEBODY SUCK THAT BABYS DICK'' permabanned
-
-Changelog - v1.13
-* Karim description updated
-* Sas description updated
-* John Michael returns to the server
-
-Changelog - v1.14
-* Moodie description updated
-* Corrections
