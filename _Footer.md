@@ -21,6 +21,8 @@
 * OST - Spends most of his day jacking off to Otaku twitch streamers, hes from the Philippines 
 * John Michael - Weirdo cracker that thinks he can mix songs or is good at it
 * Parallel - Almost kills himself over a Hug, cleans tom brady nuts every day, boston proud
+* Mojo - Philly nigga, always depressed, someone muted him and he started crying, left, now is back
+
 
 ***
 
