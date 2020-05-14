@@ -29,5 +29,4 @@
 
 ### Retired Members
 * Dior - Manlet voice face ass nigga, very hostile, tried to spoil ff7r to Raf, permabanned
-* Mojo - Philly nigga, always depressed, someone muted him and he started crying, left
 * Dew - used to spam chat with ''SOMEBODY SUCK THAT BABYS DICK'' permabanned
