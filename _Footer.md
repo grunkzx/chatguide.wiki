@@ -29,4 +29,4 @@
 ### Retired Members
 * Dior - Manlet voice face ass nigga, very hostile, tried to spoil ff7r to Raf, permabanned
 * Dew - used to spam chat with ''SOMEBODY SUCK THAT BABYS DICK'' permabanned
-* **Serene **- allegedly committed suicide, left
+* **Serene** - allegedly committed suicide, left
