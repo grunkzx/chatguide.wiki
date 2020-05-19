@@ -1,4 +1,3 @@
-* Serene - Canadian weirdo with a deep obsession with poop, u can expect him to speak about it on a daily basis, uses it as a gimmick but in reality hes addicted to it, hes proud of doing cocaine
 * vkdoom (Mr. Yeezy) - Allegedly owns a Tesla, claims to be the most wealthy chat member but avoids to show his alleged ''fortune'' and avoids joining in voice chat conversations, shits on the poor, believes hes always right in every argument, avoid debate at all cost with this poster, hates socialism, hes obsessed with the stock market
 * Katsura (Needs further research)
 * Hanako - Depressed gay weirdo, very sensitive, proud LGBT fag
@@ -30,3 +29,4 @@
 ### Retired Members
 * Dior - Manlet voice face ass nigga, very hostile, tried to spoil ff7r to Raf, permabanned
 * Dew - used to spam chat with ''SOMEBODY SUCK THAT BABYS DICK'' permabanned
+* Serene - allegedly committed suicide left
