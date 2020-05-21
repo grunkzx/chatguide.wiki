@@ -21,7 +21,7 @@
 * John Michael - Weirdo cracker that thinks he can mix songs or is good at it
 * Parallel - Almost kills himself over a Hug, cleans tom brady nuts every day, boston proud
 * Mojo - Philly nigga, always depressed, someone muted him and he started crying, left, now hes back
-
+* **Serene** - Failed suicide attempt, bipolar poop lover weirdo, does cocaine
 
 ***
 
