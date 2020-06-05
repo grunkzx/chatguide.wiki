@@ -2,6 +2,7 @@
 * Wavy
 * Aubz
 * Webbie
+* Gendo
 * Mr. Yeezy
 
 ## White Cracka Crusade 🚫
@@ -19,7 +20,6 @@
 * OST
 
 ## Arabic fam 🐪
-* Gendo
 * Anik
 * Moodie
 
