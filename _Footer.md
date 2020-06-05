@@ -1,4 +1,4 @@
-* vkdoom (Mr. Yeezy) - Allegedly owns a Tesla, claims to be the most wealthy chat member but avoids to show his alleged ''fortune'' and avoids joining in voice chat conversations, shits on the poor, believes hes always right in every argument, avoid debate at all cost with this poster, hates socialism, hes obsessed with the stock market
+* vkdoom (Mr. Yeezy) - Allegedly owns a Tesla, claims to be the most wealthy chat member but avoids to show his alleged ''fortune'' and avoids joining in voice chat conversations, shits on the poor, believes hes always right in every argument, avoid debate at all cost with this poster, hates socialism, hes obsessed with the stock market, allegedly donated $250.00 to BlackLivesMatter
 * Katsura (Needs further research)
 * Hanako - Depressed gay weirdo, very sensitive, proud LGBT fag
 * Ghost - another gay weirdo, stay away from this poster he will try to fuck you if he gets a chance
