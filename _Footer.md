@@ -21,7 +21,7 @@
 * John Michael - Weirdo cracker that thinks he can mix songs or is good at it
 * Parallel - Almost kills himself over a Hug, cleans tom brady nuts every day, boston proud
 * Mojo - Philly nigga, always depressed, someone muted him and he started crying, left, now hes back
-* **Serene** - Failed suicide attempt, bipolar poop lover weirdo, does cocaineo, go his account deleted then cameback, serene is convinced long time enemy mr yeezy is perpetrator of such act
+* Serene - Failed suicide attempt, bipolar poop lover weirdo, cocaine junkie, got his account deleted then he cameback on the same day it was deleted, serene is convinced long time enemy mr yeezy is perpetrator of such act
 
 ***
 NEW SECTION - Groups - Click here
