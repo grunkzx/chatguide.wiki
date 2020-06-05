@@ -24,30 +24,7 @@
 * **Serene** - Failed suicide attempt, bipolar poop lover weirdo, does cocaineo, go his account deleted then cameback, serene is convinced long time enemy mr yeezy is perpetrator of such act
 
 ***
-
-Black Panthers
-* Wavy
-* Aubz
-* Webbie
-* Mr. Yeezy
-
-White Cracka Crusade
-* John Michael
-* Trill
-* Sas
-
-Mixed Cult
-* Serene (GOOK + BLACK)
-* Ghost (BLACK + CRACKER)
-* Flan (WHITE + UNKNOWN)
-
-Gook gang
-OST
-
-Arabic fam
-* Gendo
-* Anik
-* Moodie
+NEW SECTION - Groups - Click here
 
 ### Retired Members
 * Dior - Manlet voice face ass nigga, very hostile, tried to spoil ff7r to Raf, permabanned
