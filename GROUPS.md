@@ -9,13 +9,13 @@ White Cracka Crusade
 * Trill
 * Sas
 
-Mixed Cult
+# Mixed Cult
 * Serene (GOOK + BLACK)
 * Ghost (BLACK + CRACKER)
 * Flan (WHITE + UNKNOWN)
 
 Gook gang
-OST
+**OST**
 
 Arabic fam
 * Gendo
