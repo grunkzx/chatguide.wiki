@@ -13,7 +13,6 @@
 * The Homie - Says non sense on 90% of his posts, almost chokes on corn - [Here](https://i.imgur.com/Y6n0frx.png)
 * Shattered - Fattest poster, known for his raw fried chicken of death - [Here](https://i.imgur.com/cOIjsBe.png)
 * Dot - Very inactive poster
-* Trill - Chill poster, cracka antics  
 * Aubz - Creator of this list
 * Webbie - Will do anything in his power to defeat Donald J. Trump, even if electing Joe Biden is necessary
 * Dean (Needs further research)
@@ -28,7 +27,7 @@
 ***
 
 ### Lurkers (Muted)
-Trill - Open racism
+* Trill - Open racism, used to be chill but now has cracka antics
 
 ### Retired Members
 * Dior - Manlet voice face ass nigga, very hostile, tried to spoil ff7r to Raf, permabanned
