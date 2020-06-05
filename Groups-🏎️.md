@@ -15,7 +15,7 @@
 * Flan (WHITE + UNKNOWN)
 * Raf (UNKNOWN + UNKNOWN)
 
-Gook gang 🎎
+## Gook gang 🎎
 * OST
 
 ## Arabic fam 🐪
