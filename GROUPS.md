@@ -15,7 +15,7 @@
 * Flan (WHITE + UNKNOWN)
 
 # Gook gang
-**OST**
+* OST
 
 # Arabic fam
 * Gendo
