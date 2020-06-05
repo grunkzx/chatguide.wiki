@@ -13,6 +13,7 @@
 * Serene (GOOK + BLACK)
 * Ghost (BLACK + CRACKER)
 * Flan (WHITE + UNKNOWN)
+* Raf (UNKNOWN + UNKNOWN)
 
 # Gook gang 🎎
 * OST
