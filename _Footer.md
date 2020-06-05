@@ -45,9 +45,9 @@ Gook gang
 OST
 
 Arabic fam
-Gendo
-Anik
-Moodie
+* Gendo
+* Anik
+* Moodie
 
 ### Retired Members
 * Dior - Manlet voice face ass nigga, very hostile, tried to spoil ff7r to Raf, permabanned
