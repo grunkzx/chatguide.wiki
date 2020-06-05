@@ -1,4 +1,4 @@
-# Black Panthers 👨🏿✊🏿
+# Black Panthers ✊🏿
 * Wavy
 * Aubz
 * Webbie
