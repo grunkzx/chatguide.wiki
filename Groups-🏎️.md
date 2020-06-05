@@ -4,7 +4,7 @@
 * Webbie
 * Mr. Yeezy
 
-# White Cracka Crusade 🛑
+# White Cracka Crusade 🚫
 * John Michael
 * Trill
 * Sas
