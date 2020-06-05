@@ -3,13 +3,13 @@
 * Hanako - Depressed gay weirdo, very sensitive, proud LGBT fag
 * Ghost - another gay weirdo, stay away from this poster he will try to fuck you if he gets a chance
 * Flan - Spends most of his day jacking off to cp type shit, he fucked a 16 year old	
-* Moodie - Indian nigga that lives in NY,  pro capitalism, pro Trump
+* Moodie - nnigga that lives in NY,   pro capitalism, pro Trump and new yorker
 * Sas - Most weirdo poster contender, refers himself as a ''she'', wont talk on voice chat ever, could be a mute person
 * Karim - Bestiality avocate, wants to pregnate numerous exotic animals
 * Gendo - Pro black, has done very questionable acts in the past, he was crushed by bernie sanders lost, won't vote
 * Anik - (Needs further research)
-* Raf - Dominican, likes video games and japan culture, smarty pants face ass
-* Wavy - Pro black, Most knowledgeable, roast chat members who deserve it A LOT
+* Raf - likes video games and japan culture, smarty pants face ass
+* Wavy - Most knowledgeable, roast chat members who deserve it A LOT
 * The Homie - Says non sense on 90% of his posts, almost chokes on corn - [Here](https://i.imgur.com/Y6n0frx.png)
 * Shattered - Fattest poster, known for his raw fried chicken of death - [Here](https://i.imgur.com/cOIjsBe.png)
 * Dot - Very inactive poster
