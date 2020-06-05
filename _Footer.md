@@ -27,6 +27,9 @@
 **NEW SECTION!** **[GROUPS]** [CLICK HERE](https://github.com/grunkzx/chatguide/wiki/Groups-%F0%9F%8F%8E%EF%B8%8F)
 ***
 
+### Lurkers (Muted)
+Trill - Open racism
+
 ### Retired Members
 * Dior - Manlet voice face ass nigga, very hostile, tried to spoil ff7r to Raf, permabanned
 * Dew - used to spam chat with ''SOMEBODY SUCK THAT BABYS DICK'' permabanned
