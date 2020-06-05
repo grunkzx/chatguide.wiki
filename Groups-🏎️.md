@@ -24,7 +24,7 @@
 * Moodie
 
 ## Bean burrito 🌮
-**The Homie**
+* The Homie
 
 ***
 _List is subject to change._
