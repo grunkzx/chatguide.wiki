@@ -13,7 +13,7 @@
 ## Mixed Cult 🎨
 * Serene (GOOK + BLACK)
 * Ghost (BLACK + CRACKER)
-* Flan (WHITE + UNKNOWN)
+* Flan (CRACKER + UNKNOWN)
 * Raf (UNKNOWN + UNKNOWN)
 
 ## Gook gang 🎎
