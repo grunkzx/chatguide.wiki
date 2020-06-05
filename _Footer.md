@@ -28,6 +28,7 @@
 
 ### Lurkers (Muted)
 * Trill - Open racism, used to be chill but now has cracka antics
+* John Michael - Weirdo cracker that thinks he can mix songs or is good at it, muted for open racism
 
 ### Retired Members
 * Dior - Manlet voice face ass nigga, very hostile, tried to spoil ff7r to Raf, permabanned
