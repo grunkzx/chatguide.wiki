@@ -24,7 +24,7 @@
 * Serene - Failed suicide attempt, bipolar poop lover weirdo, cocaine junkie, got his account deleted then he cameback on the same day it was deleted, serene is convinced long time enemy mr yeezy is perpetrator of such act
 
 ***
-**NEW SECTION!** **[GROUPS]** [Click here](https://github.com/grunkzx/chatguide/wiki/Groups-%F0%9F%8F%8E%EF%B8%8F)
+**NEW SECTION!** **[GROUPS]** [CLICK HERE](https://github.com/grunkzx/chatguide/wiki/Groups-%F0%9F%8F%8E%EF%B8%8F)
 ***
 
 ### Retired Members
