@@ -4,6 +4,8 @@
 * Webbie
 * Gendo
 * Mr. Yeezy
+* Raf
+* Mojo
 
 ## White Cracka Crusade 🚫
 * John Michael
@@ -14,7 +16,6 @@
 * Serene (GOOK + BLACK)
 * Ghost (BLACK + CRACKER)
 * Flan (CRACKER + UNKNOWN)
-* Raf (UNKNOWN + UNKNOWN)
 
 ## Gook gang 🎎
 * OST
