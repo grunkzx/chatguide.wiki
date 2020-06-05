@@ -13,13 +13,13 @@
 * The Homie - Says non sense on 90% of his posts, almost chokes on corn - [Here](https://i.imgur.com/Y6n0frx.png)
 * Shattered - Fattest poster, known for his raw fried chicken of death - [Here](https://i.imgur.com/cOIjsBe.png)
 * Dot - Very inactive poster
-* Trill - Chill poster
+* Trill - Chill poster, cracka antics  
 * Aubz - Creator of this list
 * Webbie - Will do anything in his power to defeat Donald J. Trump, even if electing Joe Biden is necessary
 * Dean (Needs further research)
 * OST - Spends most of his day jacking off to Otaku twitch streamers, hes from the Philippines 
 * John Michael - Weirdo cracker that thinks he can mix songs or is good at it
-* Parallel - Almost kills himself over a Hug, cleans tom brady nuts every day, boston proud
+* Parallel - Almost killed himself over a Hug, cleans tom brady nuts every day, boston proud
 * Mojo - Philly nigga, always depressed, someone muted him and he started crying, left, now hes back
 * Serene - Failed suicide attempt, bipolar poop lover weirdo, cocaine junkie, got his account deleted then he cameback on the same day it was deleted, serene is convinced long time enemy mr yeezy is perpetrator of such act
 
