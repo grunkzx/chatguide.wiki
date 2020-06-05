@@ -24,5 +24,4 @@
 * Moodie
 
 ***
-
-List is subject to change.
+_List is subject to change._
