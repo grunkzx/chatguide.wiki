@@ -14,19 +14,34 @@
 * Shattered - Fattest poster, known for his raw fried chicken of death - [Here](https://i.imgur.com/cOIjsBe.png)
 * Dot - Very inactive poster
 * Trill - Chill poster
-* Aubz - Dominican, creator of this list
-* Webbie - Pro black, will do anything in his power to defeat Donald J. Trump, even if electing Joe Biden is necessary
+* Aubz - Creator of this list
+* Webbie - Will do anything in his power to defeat Donald J. Trump, even if electing Joe Biden is necessary
 * Dean (Needs further research)
 * OST - Spends most of his day jacking off to Otaku twitch streamers, hes from the Philippines 
 * John Michael - Weirdo cracker that thinks he can mix songs or is good at it
 * Parallel - Almost kills himself over a Hug, cleans tom brady nuts every day, boston proud
 * Mojo - Philly nigga, always depressed, someone muted him and he started crying, left, now hes back
-* **Serene** - Failed suicide attempt, bipolar poop lover weirdo, does cocaine
+* **Serene** - Failed suicide attempt, bipolar poop lover weirdo, does cocaineo, go his account deleted then cameback, serene is convinced long time enemy mr yeezy is perpetrator of such act
 
 ***
+White Cracka Crusade
+John Michael
+Trill
+Sas
 
+Black Panthers
+Wavy
+Aubz
+Webbie
+
+Mixed Cult
+Serene (GOOK + BLACK)
+Ghost (BLACK + CRACKER)
+Flan (WHITE + UNKNOWN)
+
+Gook gang
+OST
 
 ### Retired Members
 * Dior - Manlet voice face ass nigga, very hostile, tried to spoil ff7r to Raf, permabanned
 * Dew - used to spam chat with ''SOMEBODY SUCK THAT BABYS DICK'' permabanned
-* **Serene** - allegedly committed suicide, left
