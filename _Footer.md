@@ -1,7 +1,7 @@
 * vkdoom (Mr. Yeezy) - Allegedly owns a Tesla, claims to be the most wealthy chat member but avoids to show his alleged ''fortune'' and avoids joining in voice chat conversations, shits on the poor, believes hes always right in every argument, avoid debate at all cost with this poster, hates socialism, hes obsessed with the stock market
 * Katsura (Needs further research)
 * Hanako - Depressed gay weirdo, very sensitive, proud LGBT fag
-* Ghost - another gay weirdo, stay away from this poster he will try to fuck you if he gets a chance, his race is definitely not black
+* Ghost - another gay weirdo, stay away from this poster he will try to fuck you if he gets a chance
 * Flan - Spends most of his day jacking off to cp type shit, he fucked a 16 year old	
 * Moodie - Indian nigga that lives in NY,  pro capitalism, pro Trump
 * Sas - Most weirdo poster contender, refers himself as a ''she'', wont talk on voice chat ever, could be a mute person
@@ -24,23 +24,30 @@
 * **Serene** - Failed suicide attempt, bipolar poop lover weirdo, does cocaineo, go his account deleted then cameback, serene is convinced long time enemy mr yeezy is perpetrator of such act
 
 ***
-White Cracka Crusade
-John Michael
-Trill
-Sas
 
 Black Panthers
-Wavy
-Aubz
-Webbie
+* Wavy
+* Aubz
+* Webbie
+* Mr. Yeezy
+
+White Cracka Crusade
+* John Michael
+* Trill
+* Sas
 
 Mixed Cult
-Serene (GOOK + BLACK)
-Ghost (BLACK + CRACKER)
-Flan (WHITE + UNKNOWN)
+* Serene (GOOK + BLACK)
+* Ghost (BLACK + CRACKER)
+* Flan (WHITE + UNKNOWN)
 
 Gook gang
 OST
+
+Arabic fam
+Gendo
+Anik
+Moodie
 
 ### Retired Members
 * Dior - Manlet voice face ass nigga, very hostile, tried to spoil ff7r to Raf, permabanned
