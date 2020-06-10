@@ -6,16 +6,17 @@
 * Mr. Yeezy
 * Raf
 * Mojo
+* Dior
 
 ## White Cracka Crusade 🚫
 * John Michael
 * Trill
 * Sas
+* Flan
 
 ## Mixed Cult 🎨
 * Serene (GOOK + BLACK)
 * Ghost (BLACK + CRACKER)
-* Flan (CRACKER + UNKNOWN)
 
 ## Gook gang 🎎
 * OST
