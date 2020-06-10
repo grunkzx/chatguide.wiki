@@ -29,8 +29,8 @@
 ***
 
 ### Recent Events
-Flan was exposed as a racist, was banned  and re-invited on the same day - [Click Here](https://i.imgur.com/6QYlmeG.png)
-Serene got hiss account deleted allegedly by Kat
+* Flan was exposed as a racist, was banned  and re-invited on the same day - [Click Here](https://i.imgur.com/6QYlmeG.png)
+* Serene got hiss account deleted allegedly by Kat
 
 ### Lurkers (Muted)
 * John Michael - Weirdo cracker that thinks he can mix songs or is good at it, muted for open racism
