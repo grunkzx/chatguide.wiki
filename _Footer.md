@@ -23,7 +23,7 @@
 * Serene - Failed suicide attempt, bipolar poop lover weirdo, cocaine junkie, got his account deleted then he cameback on the same day it was deleted, serene is convinced long time enemy mr yeezy is perpetrator of such act, it was later revealed by Kat himself he was the one who got his acct deleted
 * Trill - Open racism, used to be chill but now has cracka antics, apparently was unmuted
 * Dior - Manlet voice face ass nigga, very hostile, tried to spoil ff7r to Raf, permabanned, months later now unbannned
-* Hero - Known for making bad decisions, got scammed $1,500.00 and ignored chat advised before the deal, allegedly dead broke
+* Hero - Known for making bad decisions, got scammed $1,500.00 and ignored chat advise before the deal, allegedly dead broke
 
 ***
 **NEW SECTION!** **[GROUPS]** [CLICK HERE](https://github.com/grunkzx/chatguide/wiki/Groups-%F0%9F%8F%8E%EF%B8%8F)
