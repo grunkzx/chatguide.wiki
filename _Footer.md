@@ -29,7 +29,7 @@
 ***
 
 ### Recent Events
-Flan was exposed as a racist, was banned  and re-invited on the same day - ![Click Here](https://i.imgur.com/6QYlmeG.png)
+Flan was exposed as a racist, was banned  and re-invited on the same day - [Click Here](https://i.imgur.com/6QYlmeG.png)
 Serene got hiss account deleted allegedly by Kat
 
 ### Lurkers (Muted)
