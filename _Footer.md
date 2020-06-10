@@ -15,7 +15,7 @@
 * Shattered - Fattest poster, known for his raw fried chicken of death - [Here](https://i.imgur.com/cOIjsBe.png)
 * Dot - Very inactive poster
 * Webbie - Will do anything in his power to defeat Donald J. Trump, even if electing Joe Biden is necessary
-* Dean (Needs further research)
+* Dean - (Needs further research)
 * OST - Spends most of his day jacking off to Otaku twitch streamers, hes from the Philippines 
 * John Michael - Weirdo cracker that thinks he can mix songs or is good at it
 * Parallel - Almost killed himself over a Hug, cleans tom brady nuts every day, boston proud
