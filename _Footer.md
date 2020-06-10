@@ -20,7 +20,7 @@
 * John Michael - Weirdo cracker that thinks he can mix songs or is good at it
 * Parallel - Almost killed himself over a Hug, cleans tom brady nuts every day, boston proud
 * Mojo - Philly nigga, always depressed, someone muted him and he started crying, left, now hes back
-* Serene - Failed suicide attempt, bipolar poop lover weirdo, cocaine junkie, got his account deleted then he cameback on the same day it was deleted, serene is convinced long time enemy mr yeezy is perpetrator of such act
+* Serene - Failed suicide attempt, bipolar poop lover weirdo, cocaine junkie, got his account deleted then he cameback on the same day it was deleted, serene is convinced long time enemy mr yeezy is perpetrator of such act, it was later revealed that Kat was the one who got his acct deleted
 * Trill - Open racism, used to be chill but now has cracka antics, apparently he was unmuted
 * Dior - Manlet voice face ass nigga, very hostile, tried to spoil ff7r to Raf, permabanned, months later now unbannned
 
@@ -30,7 +30,6 @@
 
 ### Recent Events
 * Flan was exposed as a racist, was banned  and re-invited on the same day - [Click Here](https://i.imgur.com/6QYlmeG.png)
-* Serene got hiss account deleted allegedly by Kat
 
 ### Lurkers (Muted)
 * John Michael - Weirdo cracker that thinks he can mix songs or is good at it, muted for open racism
