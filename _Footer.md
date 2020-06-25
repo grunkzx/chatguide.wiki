@@ -30,6 +30,7 @@
 ***
 
 ### Recent Events
+* Flan leaves retired members section
 * Flan is unbanned after shitting on islam prime leader
 * Agreement is broken, Aubz announces permanent chat retirement
 * After an agreement, Aubz returns to the chat
@@ -41,3 +42,4 @@
 
 ### Retired Members
 * Dew - Used to spam chat with ''SOMEBODY SUCK THAT BABYS DICK'' - permabanned
+* Aubz - Agreement is broken, self retires permanently 
