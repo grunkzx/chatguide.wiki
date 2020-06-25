@@ -30,8 +30,10 @@
 ***
 
 ### Recent Events
+* Flan is unbanned after shitting on islam prime leader
+* Agreement is broken, Aubz announces permanent chat retirement
 * After an agreement, Aubz returns to the chat
-* Flan joins retired members section
+* Flan joins retired members section fro
 * Flan was exposed as a racist, was banned and re-invited on the same day [CLICK HERE](https://i.imgur.com/6QYlmeG.png)
 
 ### Lurkers (Muted)
@@ -39,4 +41,3 @@
 
 ### Retired Members
 * Dew - Used to spam chat with ''SOMEBODY SUCK THAT BABYS DICK'' - permabanned
-* Flan - Said Muhammad was a pedophile, which is ironic - permabanned indefinitely 
