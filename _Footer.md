@@ -30,7 +30,7 @@
 ***
 
 ### Recent Events
-* After an agreement, Aubz returns
+* After an agreement, Aubz returns to the chat
 * Flan joins retired members section
 * Flan was exposed as a racist, was banned and re-invited on the same day [CLICK HERE](https://i.imgur.com/6QYlmeG.png)
 
