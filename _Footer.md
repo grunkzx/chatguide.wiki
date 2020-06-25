@@ -30,12 +30,13 @@
 ***
 
 ### Recent Events
+* After an agreement, Aubz returns
+* Flan joins retired members section
 * Flan was exposed as a racist, was banned and re-invited on the same day [CLICK HERE](https://i.imgur.com/6QYlmeG.png)
-* Groups section updated
 
 ### Lurkers (Muted)
 * John Michael - Weirdo cracker that thinks he can mix songs or is good at it, muted for open racism
 
 ### Retired Members
-* Dew - Used to spam chat with ''SOMEBODY SUCK THAT BABYS DICK'' permabanned
-* Aubz - Self retired since some individuals ruined chat,  will comeback once chat becomes pure again
+* Dew - Used to spam chat with ''SOMEBODY SUCK THAT BABYS DICK'' - permabanned
+* Flan - Said Muhammad was a pedophile, which is ironic - permabanned indefinitely 
