@@ -1,3 +1,10 @@
-## REBORN UPDATE - 6/24/2020
+## DOOMSDAY UPDATE - 6/24/2020 - UPDATE #2
 
-After today's events, i announce my return to the chat, keep in mind that i will always stand for what's right.
+Yes, i was going to comeback but someone fucked it up.
+
+I met some very valuable friends in the chat, just because i don't past there anymore doesn't me we can't still communicate, you can find me in my server, you can pm me for an invite.
+
+## REBORN UPDATE - 6/24/2020 - UPDATE #1
+
+_After today's events, i announce my return to the chat, keep in mind that i will always stand for what's right._
+
