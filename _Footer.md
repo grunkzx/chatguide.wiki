@@ -42,4 +42,4 @@
 
 ### Retired Members
 * Dew - Used to spam chat with ''SOMEBODY SUCK THAT BABYS DICK'' - permabanned
-* Aubz - Agreement is broken, self retires permanently 
+* Aubz - Previous agreement it's broken - self retires permanently 
