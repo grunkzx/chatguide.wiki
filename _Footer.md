@@ -25,9 +25,6 @@
 * Dior - Manlet voice face ass nigga, very hostile, tried to spoil ff7r to Raf, permabanned, months later now unbannned
 * Hero - Known for making bad decisions, got scammed $1,500.00 and ignored chat advise before the deal, allegedly dead broke
 
-***
-**NEW SECTION!** **[GROUPS]** [CLICK HERE](https://github.com/grunkzx/chatguide/wiki/Groups-%F0%9F%8F%8E%EF%B8%8F)
-***
 
 ### Recent Events
 * Flan leaves retired members section
