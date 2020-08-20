@@ -1,42 +1,59 @@
-* Aubz - Creator of this list
-* vkdoom (Mr. Yeezy) - Allegedly owns a Tesla, claims to be the most wealthy chat member but avoids to show his alleged ''fortune'' and avoids joining in voice chat conversations, shits on the poor, believes hes always right in every argument, avoid debate at all cost with this poster, hates socialism, hes obsessed with the stock market, allegedly donated $250.00 to BlackLivesMatter
-* Katsura (Needs further research)
-* Hanako - Depressed gay weirdo, very sensitive, proud LGBT fag
-* Ghost - another gay weirdo, stay away from this poster he will try to fuck you if he gets a chance
-* Flan - Spends most of his day jacking off to cp type shit, he fucked a 16 year old	
-* Moodie - nnigga that lives in NY,   pro capitalism, pro Trump and new yorker
-* Sas - Most weirdo poster contender, refers himself as a ''she'', wont talk on voice chat ever, could be a mute person
-* Karim - Bestiality avocate, wants to pregnate numerous exotic animals
-* Gendo - Pro black, has done very questionable acts in the past, he was crushed by bernie sanders lost, won't vote
-* Anik - (Needs further research)
-* Raf - likes video games and japan culture, smarty pants face ass, unable to defeat Dior currently
-* Wavy - Most knowledgeable, roast chat members who deserve it A LOT
-* The Homie - Says non sense on 90% of his posts, almost chokes on corn - [Here](https://i.imgur.com/Y6n0frx.png)
-* Shattered - Fattest poster, known for his raw fried chicken of death - [Here](https://i.imgur.com/cOIjsBe.png)
-* Dot - Very inactive poster
-* Webbie - Will do anything in his power to defeat Donald J. Trump, even if electing Joe Biden is necessary
-* Dean - (Needs further research)
-* OST - Spends most of his day jacking off to Otaku twitch streamers, hes from the Philippines 
-* John Michael - Weirdo cracker that thinks he can mix songs or is good at it
-* Parallel - Almost killed himself over a Hug, cleans tom brady nuts every day, boston proud
-* Mojo - Philly nigga, always depressed, someone muted him and he started crying, left, now hes back
-* Serene - Failed suicide attempt, bipolar poop lover weirdo, cocaine junkie, got his account deleted then he cameback on the same day it was deleted, serene is convinced long time enemy mr yeezy is perpetrator of such act, it was later revealed by Kat himself he was the one who got his acct deleted
-* Trill - Open racism, used to be chill but now has cracka antics, apparently was unmuted
-* Dior - Manlet voice face ass nigga, very hostile, tried to spoil ff7r to Raf, permabanned, months later now unbannned
-* Hero - Known for making bad decisions, got scammed $1,500.00 and ignored chat advise before the deal, allegedly dead broke
+_List could be incomplete and it's constantly changing, since i cant keep up with everything that happens in the server by myself or can't remember it all that has happened, some users may lack descriptions because they are in downloading status [D] and other status such as [G] for LGBT, [C] Coon, feel free to correct me or send me suggestions._
 
 
-### Recent Events
-* Flan leaves retired members section
-* Flan is unbanned after shitting on islam prime leader
-* Agreement is broken, Aubz announces permanent chat retirement
-* After an agreement, Aubz returns to the chat
-* Flan joins retired members section fro
-* Flan was exposed as a racist, was banned and re-invited on the same day [CLICK HERE](https://i.imgur.com/6QYlmeG.png)
+***
 
-### Lurkers (Muted)
-* John Michael - Weirdo cracker that thinks he can mix songs or is good at it, muted for open racism
 
-### Retired Members
-* Dew - Used to spam chat with ''SOMEBODY SUCK THAT BABYS DICK'' - permabanned
-* Aubz - Previous agreement it's broken - self retires permanently 
+✨ **OGs**
+* Aubz (Dub) - From DR.
+* Moodie - Has said some very questionable shit, new yorker, spent more than $3,000.00 in a popular gatcha mobile game called Fate Grand/Order.
+* Karin - Pro Zoophilia.
+* Wavy [D]
+* Mojo - From Philly, latin blood, doesn't even rep the Philadelphia Eagles. [WHAT?](https://twitter.com/FadingSrs/status/1224184986456199173?s=20)
+* Katsura [D]
+* Sas - From Seattle, won't speak in vc for unknown reasons, theres not enough evidence to confirm gender or sexual orientation, only ''female'' member in server active.
+* Mr. Yeezy - Owns a Tesla and invests in Tesla, donated 50.00 to BLM, hates Drake with his guts and will bring Drake whenever coonye west is being grilled.
+* OST - Filipino Bodybuilder, twitch.tv freak.
+* Hero [C] Lives in a different reality just like Ghost he was diagnosed with a severe mental disorder, voted for trump, spends 80% of his income in Massimo Dutti overpriced clothing, got scammed dont even bother.
+* Raf (Trap Star) - From DR.
+* Webbie [D]
+* Shattered [G]
+* Pain Face - Very long crazy history to tell but he may be willing to tell you his dark past.
+* Dior - From Detroit, made maui leave(?), had legendary beef with Adrian.
+* Dean - From France.
+* Anik - Tried to convince chat Aubz fucked a pig, failed miserably.
+
+⭐ **Inactive OGs**
+* Boule [D]
+* Never Fading (BabyTron) [D]
+* Just D [D]
+* BP - New yorker.
+
+
+🚫 **Stay away from/Do not engage**
+* Ghost 
+* Hero 
+* Serene
+
+
+👶 **New Mambers**
+* Step Dad (Villain) - [The man himself.](https://cdn.discordapp.com/attachments/440024905224814602/746089757603528796/unknown.png)
+* Ghost [G] Has a severe mental disorder, has done meth and acid, was homeless at some point and got stabbed, lost to a female in combat, nutted in his cat face, he's ''trying'' to lose weight and go sober, stayed at a mental hospital but didnt work.
+* Tyler - From Detroit.
+* Aetrjh [D]
+* Serene [G] From Canada, got caught in voice chat sucking his pusher off in exchange for coke and he tried to deny it, does coke on a daily basis, attempted suicide, has been in jail before, is a failure and lives off the drug money, known as the scat monster.
+* Dew - Known for saying ''somebody suck that baby's dick'' ass nigga.
+
+🚀 **Retired/Kicked**
+* Flan - Left after after being roast to death for being a racist.
+* The Homie - Lied about his reasoning for leaving the server, left.
+* Hanako [G] Kicked.
+* Maui - Left, had beefed with Dior prior leaving the server.
+* Dot - Left after he was obliterated by Aubz in a Street Fighter V match.
+* Clyde - From France, kicked.
+
+
+***
+
+
+PS: The server is filled with inactive users, so i wouldn't be surprised if there's duplicate accounts or intruders in the server lurking with fake accounts.
