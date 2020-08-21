@@ -56,5 +56,5 @@
 
 
 🎮 **Currently Playing**
-* Street Fighter V [ACTIVE] - Cross Platform PS4+PC - DOJO: JUANYEAR - Purchase Champion Edition if you are going to buy it.
+* Street Fighter V [ACTIVE] - Cross Platform PS4+PC - DOJO: JUANYEAR - Purchase CE if you are going to buy it.
 * Baldur's Gate 3 [COMING SOON]  - PC Only - Early Accsess September 30th on Steam.
