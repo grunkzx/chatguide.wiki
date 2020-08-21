@@ -45,7 +45,7 @@
 * Dew - Known for saying ''somebody suck that baby's dick'' ass nigga.
 
 ⚰️ **Retired/Kicked**
-* Flan - Left after after being roast to death for being a racist. [PROOF](https://i.imgur.com/6QYlmeG.png)
+* Flan - Left after after being roasted to death for being a racist. [PROOF](https://i.imgur.com/6QYlmeG.png)
 * The Homie - Lied about his reasoning for leaving the server, known glizzy warrior, left. [HERE](https://i.imgur.com/Y6n0frx.png)
 * Hanako [G] Kicked.
 * Maui - Left, had beefed with Dior prior leaving the server.
