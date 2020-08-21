@@ -23,6 +23,9 @@ _List could be incomplete and it's constantly changing, since i cant keep up wit
 * Dean - From France.
 * Anik - Tried to convince chat Aubz fucked a pig, failed miserably.
 
+🎖️ **Veterans [1+ Years]**
+* Joven - Almost claps his ex, got a reistranted order, suicidal.
+
 ⭐ **Inactive OGs**
 * Boule [D]
 * Never Fading (BabyTron) [D]
@@ -38,13 +41,13 @@ _List could be incomplete and it's constantly changing, since i cant keep up wit
 
 👶 **New Mambers**
 * Step Dad (Villain) - [The man himself.](https://cdn.discordapp.com/attachments/440024905224814602/746089757603528796/unknown.png)
-* Ghost [G] Has a severe mental disorder, has done meth and acid, was homeless at some point and got stabbed, lost to a female in combat, nutted in his cat face, he's ''trying'' to lose weight and go sober, stayed at a mental hospital but didnt work.
+* Ghost [G] Has a severe mental disorder, has done meth and acid, was homeless at some point and got stabbed, lost to a female in combat, nutted in his cat face, he's ''trying'' to lose weight and go sober, stayed at a mental hospital but didnt work, attempted suicide.
 * Tyler - From Detroit.
 * Aetrjh [D]
 * Serene [G] From Canada, got caught in voice chat sucking his pusher off in exchange for coke and he tried to deny it, does coke on a daily basis, attempted suicide, has been in jail before, is a failure and lives off the drug money, known as the scat monster.
 * Dew - Known for saying ''somebody suck that baby's dick'' ass nigga.
 
-🚀 **Retired/Kicked**
+⚰️ **Retired/Kicked**
 * Flan - Left after after being roast to death for being a racist.
 * The Homie - Lied about his reasoning for leaving the server, left.
 * Hanako [G] Kicked.
@@ -52,6 +55,9 @@ _List could be incomplete and it's constantly changing, since i cant keep up wit
 * Dot - Left after he was obliterated by Aubz in a Street Fighter V match.
 * Clyde - From France, kicked.
 
+🎮 **Currently Playing**
+* Street Fighter V [ACTIVE] - Cross Platform PS4+PC - DOJO: JUANYEAR
+* Baldur's Gate 3 [SOON]  - PC Only
 
 ***
 
