@@ -10,7 +10,7 @@
 * Sas - From Seattle, won't speak in vc for unknown reasons, theres not enough evidence to confirm gender or sexual orientation, only ''female'' member in server active.
 * Mr. Yeezy - Owns a Tesla and invests in Tesla, donated 50.00 to BLM, hates Drake with his guts and will bring Drake whenever coonye west is being grilled.
 * OST - Filipino Bodybuilder, twitch.tv freak.
-* Hero [C] Lives in a different reality just like Ghost he was diagnosed with a severe mental disorder, voted for trump, spends 80% of his income in Massimo Dutti overpriced clothing, got scammed dont even bother, known for making bad decisions, 
+* Hero [C] Lives in a different reality just like Ghost he was diagnosed with a severe mental disorder, voted for trump, spends 80% of his income in Massimo Dutti overpriced clothing, got scammed even tho he was warned before the deal, known for making bad decisions. 
 * Raf (Trap Star) - From DR.
 * Webbie [D]
 * Shattered [G] [Known for his infamous cook.](https://i.imgur.com/cOIjsBe.png)
