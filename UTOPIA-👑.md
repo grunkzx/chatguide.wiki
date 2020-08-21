@@ -54,6 +54,7 @@
 * Clyde - From France, kicked.
 * John Michael - Kicked for being a racist.
 * Parallel - Almost killed himself over a Hug, cleans tom brady nuts every day, die hard bostonier, left.
+* Eden - RIP.
 
 
 🎮 **Currently Playing**
