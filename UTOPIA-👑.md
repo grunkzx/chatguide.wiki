@@ -21,6 +21,7 @@
 
 🎖️ **Veterans [1+ Years]**
 * Joven - Almost claps his ex, got a reistranted order, suicidal.
+* Trill - Racist, somehow still in the server.
 
 ⭐ **Inactive OGs**
 * Boule [D]
@@ -45,11 +46,12 @@
 
 ⚰️ **Retired/Kicked**
 * Flan - Left after after being roast to death for being a racist. [PROOF](https://i.imgur.com/6QYlmeG.png)
-* The Homie - Lied about his reasoning for leaving the server, left.
+* The Homie - Lied about his reasoning for leaving the server, known glizzy warrior, left. [HERE](https://i.imgur.com/Y6n0frx.png)
 * Hanako [G] Kicked.
 * Maui - Left, had beefed with Dior prior leaving the server.
 * Dot - Left after he was obliterated by Aubz in a Street Fighter V match.
 * Clyde - From France, kicked.
+* John Michael - Kicked for being a racist.
 
 🎮 **Currently Playing**
 * Street Fighter V [ACTIVE] - Cross Platform PS4+PC - DOJO: JUANYEAR
