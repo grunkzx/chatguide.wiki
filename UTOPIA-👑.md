@@ -22,6 +22,7 @@
 🎖️ **Veterans [1+ Years]**
 * Joven - Almost claps his ex, got a reistranted order, suicidal.
 * Trill - Racist, somehow still in the server.
+* Cerises [D]
 
 ⭐ **Inactive OGs**
 * Boule [D]
