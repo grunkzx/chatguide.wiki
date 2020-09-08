@@ -35,7 +35,7 @@ Avoid at all cost, members that earned WG, have done a bunch crazy shit and done
 * BP - New yorker.
 
 
-🚫 **Worst Generation**
+🚫 **The Worst Generation**
 * Ghost [G] Has a severe mental disorder, has done meth and acid, was homeless at some point and got stabbed, lost to a female in combat, nutted in his cat face, he's ''trying'' to lose weight and go sober, stayed at a mental hospital but didnt work, failed attempted suicide.
 * Hero - Lives in a different reality just like Ghost he was diagnosed with a severe mental disorder, voted for trump, got scammed even tho he was warned before the deal, known for making bad decisions and cooning. 
 * Serene - [G] From Canada, got caught in voice chat sucking his pusher off in exchange for coke and he tried to deny it, does coke on a daily basis, failed attempted suicide, has been in jail before, is a failure and lives off the drug money, known as the scat monster.
