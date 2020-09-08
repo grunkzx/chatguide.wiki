@@ -1,6 +1,11 @@
-Announcement: Introducing ''Worst Generation'' rank.
+### Announcement: 
+Introducing ''The Worst Generation'' rank.
 
 Avoid at all cost, members that earned WG rank, have said/done a bunch crazy shit and done a lot of coonery or openly self hating racists.
+
+
+***
+
 
 ✨ **OGs**
 * Aubz (Dub) - From DR.
@@ -35,7 +40,7 @@ Avoid at all cost, members that earned WG rank, have said/done a bunch crazy shi
 * Hero - Lives in a different reality just like Ghost he was diagnosed with a severe mental disorder, voted for trump, got scammed even tho he was warned before the deal, known for making bad decisions and cooning. 
 * Serene - [G] From Canada, got caught in voice chat sucking his pusher off in exchange for coke and he tried to deny it, does coke on a daily basis, failed attempted suicide, has been in jail before, is a failure and lives off the drug money, known as the scat monster.
 * Dew - Known for saying ''somebody suck that baby's dick'' ass nigga, posted a picture of his gallon full of `nut.`
-* Joven - Almost claps his ex, got a restrained order, suicidal, works with the feds, prime time coon, he did meth.
+* Joven - Almost claps his ex, got a restrained order, suicidal, works with the feds, prime time coon, has done meth.
 * Trill - Racist, somehow still in the server.
 
 👶 **New Members**
