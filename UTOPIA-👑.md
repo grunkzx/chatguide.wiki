@@ -1,11 +1,15 @@
+Announcement: Introducing ''Worst Generation'' rank.
+
+Avoid at all cost, members that earned WG rank, have said/done a bunch crazy shit and done a lot of coonery or openly self hating racists.
+
 ✨ **OGs**
 * Aubz (Dub) - From DR.
-* Moodie - Has said some very questionable shit, new yorker, spent more than $3,000.00 in a popular gatcha mobile game called Fate Grand/Order.
+* Moodie - Has said some very questionable shit, new Yorker, spent more than $3,000.00 in a popular gatcha mobile game called Fate Grand/Order.
 * Karin - Pro Zoophilia.
 * Wavy [D]
 * Mojo - From Philly, latin blood, doesn't even rep the Philadelphia Eagles. [WHAT?](https://twitter.com/FadingSrs/status/1224184986456199173?s=20)
 * Katsura [D]
-* Sas - From Seattle, won't speak in vc for unknown reasons, theres not enough evidence to confirm gender or sexual orientation, only ''female'' member in server active.
+* Sas - From Seattle, won't speak in vc for unknown reasons, there's not enough evidence to confirm gender or sexual orientation, only ''female'' member in server active.
 * Mr. Yeezy - Owns a Tesla and invests in Tesla, donated 50.00 to BLM, hates Drake with his guts and will bring Drake whenever coonye west is being grilled.
 * OST - Filipino Bodybuilder, twitch.tv freak.
 * Raf (Trap Star) - From DR.
