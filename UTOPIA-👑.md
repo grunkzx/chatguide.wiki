@@ -1,7 +1,7 @@
 ### Announcement: 
 Introducing ''The Worst Generation'' rank.
 
-Avoid at all cost, members that earned WG, have said/done a bunch crazy shit and done a lot of coonery or openly self hating racists.
+Avoid at all cost, members that earned WG, have done a bunch crazy shit and done a lot of coonery or openly self hating racists.
 
 
 ***
