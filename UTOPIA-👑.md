@@ -31,10 +31,15 @@
 * BP - New yorker.
 
 
-🚫 **Stay away from/Do not engage**
+🚫 **Worst Generation**
 * Ghost 
 * Hero 
 * Serene
+* Joven
+
+Avoid at all cost, members that earned ''Worst Generation'' rank, have said/done a bunch crazy shit and done a lot of coonery.
+
+Users not worth even a
 
 
 👶 **New Mambers**
