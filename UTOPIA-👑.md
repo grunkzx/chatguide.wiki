@@ -18,8 +18,6 @@
 * Anik - Tried to convince chat Aubz fucked a pig, failed miserably.
 
 🎖️ **Veterans [1+ Years]**
-* Joven - Almost claps his ex, got a reistranted order, suicidal.
-* Trill - Racist, somehow still in the server.
 * Cerises [D]
 
 ⭐ **Inactive OGs**
@@ -30,23 +28,20 @@
 
 
 🚫 **Worst Generation**
-* Ghost 
-* Hero 
-* Serene
-* Joven
+* Ghost [G] Has a severe mental disorder, has done meth and acid, was homeless at some point and got stabbed, lost to a female in combat, nutted in his cat face, he's ''trying'' to lose weight and go sober, stayed at a mental hospital but didnt work, failed attempted suicide.
+* Hero - Lives in a different reality just like Ghost he was diagnosed with a severe mental disorder, voted for trump, got scammed even tho he was warned before the deal, known for making bad decisions and cooning. 
+* Serene - [G] From Canada, got caught in voice chat sucking his pusher off in exchange for coke and he tried to deny it, does coke on a daily basis, failed attempted suicide, has been in jail before, is a failure and lives off the drug money, known as the scat monster.
+* Dew - Known for saying ''somebody suck that baby's dick'' ass nigga.
+* Joven - Almost claps his ex, got a restrained order, suicidal, works with the feds, prime time coon
+* Trill - Racist, somehow still in the server.
 
 Avoid at all cost, members that earned ''Worst Generation'' rank, have said/done a bunch crazy shit and done a lot of coonery.
 
-Users not worth even a
-
-
 👶 **New Mambers**
 * Step Dad (Villain) - [The man himself.](https://cdn.discordapp.com/attachments/440024905224814602/746089757603528796/unknown.png)
-* Ghost [G] Has a severe mental disorder, has done meth and acid, was homeless at some point and got stabbed, lost to a female in combat, nutted in his cat face, he's ''trying'' to lose weight and go sober, stayed at a mental hospital but didnt work, failed attempted suicide.
+* Ghost [G] 
 * Tyler - From Detroit.
 * Aetrjh [D]
-* Serene [G] From Canada, got caught in voice chat sucking his pusher off in exchange for coke and he tried to deny it, does coke on a daily basis, failed attempted suicide, has been in jail before, is a failure and lives off the drug money, known as the scat monster.
-* Dew - Known for saying ''somebody suck that baby's dick'' ass nigga.
 
 ⚰️ **Retired/Kicked**
 * Flan - Left after after being roasted to death for being a racist. [PROOF](https://i.imgur.com/6QYlmeG.png)
@@ -62,6 +57,5 @@ Users not worth even a
 
 🎮 **Currently Playing**
 * Street Fighter V [ACTIVE] - Cross Platform PS4+PC - DOJO: JUANYEAR - Purchase CE if you are going to buy it.
-* Baldur's Gate 3 [COMING SOON]  - PC Only - Early Accsess September 30th on Steam.
-* CIV [PC] - Buggy.
+* Baldur's Gate 3 [COMING SOON] - PC Only - EA September 30th on Steam.
 * Fall Guys - PC/PS4 - No cross-platform yet.
