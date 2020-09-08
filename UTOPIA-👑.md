@@ -31,10 +31,8 @@
 * Hero - Lives in a different reality just like Ghost he was diagnosed with a severe mental disorder, voted for trump, got scammed even tho he was warned before the deal, known for making bad decisions and cooning. 
 * Serene - [G] From Canada, got caught in voice chat sucking his pusher off in exchange for coke and he tried to deny it, does coke on a daily basis, failed attempted suicide, has been in jail before, is a failure and lives off the drug money, known as the scat monster.
 * Dew - Known for saying ''somebody suck that baby's dick'' ass nigga, posted a picture of his gallon full of `nut.`
-* Joven - Almost claps his ex, got a restrained order, suicidal, works with the feds, prime time coon
+* Joven - Almost claps his ex, got a restrained order, suicidal, works with the feds, prime time coon, he did meth.
 * Trill - Racist, somehow still in the server.
-
-Avoid at all cost, members that earned ''Worst Generation'' rank, have said/done a bunch crazy shit and done a lot of coonery.
 
 👶 **New Members**
 * Step Dad (Villain) - [The man himself.](https://cdn.discordapp.com/attachments/440024905224814602/746089757603528796/unknown.png), hero's twin brother.
